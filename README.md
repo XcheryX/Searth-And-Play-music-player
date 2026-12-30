@@ -37,11 +37,11 @@ pip install -U "yt-dlp[default]"
 pip install pillow        # желательно: обложки и графика в окне
 ```
 
-Плеер-бэкенд **mpv** и JavaScript-среда **Deno** (нужна `yt-dlp` для YouTube):
+Плеер-бэкенд **mpv** и необязательно JavaScript-среда **Deno** (нужна `yt-dlp` для YouTube):
 
 | ОС | Команды |
 |---|---|
-| Windows | `winget install mpv` и `winget install DenoLand.Deno` |
+| Windows | `winget install mpv` и необязательно `winget install DenoLand.Deno` |
 | macOS | `brew install mpv deno` |
 | Debian / Ubuntu | `sudo apt install mpv python3-tk`, Deno по [инструкции](https://docs.deno.com/runtime/getting_started/installation/) |
 
